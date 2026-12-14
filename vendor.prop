@@ -1,6 +1,8 @@
 # Audio
 persist.vendor.audio.fluence.voicecomm=true
-persist.vendor.audio.voicecall.speaker.stereo=true
+persist.vendor.audio.speaker.stereo=true
+persist.vendor.audio.stereo_speaker.spin.enable=true
+persist.vendor.audio.voicecall.speaker.stereo=false
 
 # Camera
 persist.vendor.camera.physical.num=4
